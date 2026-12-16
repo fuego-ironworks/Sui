@@ -3,7 +3,7 @@ name: Module
 on:
   push:
     branches:
-      - master
+      - Sui
     paths-ignore:
       - '**/README.md'
 jobs:
